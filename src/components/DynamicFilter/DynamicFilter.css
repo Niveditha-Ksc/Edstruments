@@ -1,0 +1,85 @@
+.filter-panel {
+  display: grid;
+  gap: 1rem;
+}
+
+.filter-row {
+  display: grid;
+  gap: 1rem;
+}
+
+.filter-group {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.filter-label {
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.filter-input,
+.filter-select,
+.filter-number,
+.filter-date {
+  width: 100%;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  padding: 0.75rem 0.9rem;
+  background: white;
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+
+.filter-input:focus,
+.filter-select:focus,
+.filter-number:focus,
+.filter-date:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12);
+}
+
+.filter-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: flex-end;
+}
+
+.filter-button {
+  border: none;
+  border-radius: 999px;
+  padding: 0.75rem 1.25rem;
+  font-weight: 600;
+}
+
+.filter-button.reset {
+  background: #f3f4f6;
+  color: #111827;
+}
+
+.filter-button.apply {
+  background: #2563eb;
+  color: white;
+}
+
+.filter-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.filter-chip {
+  background: #eff6ff;
+  color: #1d4ed8;
+  border-radius: 999px;
+  padding: 0.45rem 0.85rem;
+  font-size: 0.85rem;
+}
+
+@media (min-width: 720px) {
+  .filter-panel {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
